@@ -4,10 +4,10 @@ title: Lexi Privacy Policy
 
 # Lexi Privacy Policy
 
-Last updated: DRAFT (set the date when publishing)
+Last updated: October 14, 2026
 
 Lexi is a vocabulary learning app by SmartGoat. This page explains what data the app handles and where it goes.
-Contact: **SUPPORT_EMAIL**
+Contact: **lexiapp.help@gmail.com**
 
 ## The short version
 
@@ -45,7 +45,7 @@ If you enable the daily reminder, Lexi asks for notification permission and sche
 
 ## AI-generated content
 
-Decks are written by an AI model and may contain mistakes in words, translations or examples. Please double-check anything important. You can report an error at SUPPORT_EMAIL.
+Decks are written by an AI model and may contain mistakes in words, translations or examples. Please double-check anything important. You can report an error at lexiapp.help@gmail.com.
 
 ## Children
 
@@ -61,4 +61,4 @@ If this policy changes, we will update this page and the date above.
 
 ## Contact
 
-SUPPORT_EMAIL
+lexiapp.help@gmail.com
