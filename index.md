@@ -11,7 +11,7 @@ Contact: **lexiapp.help@gmail.com**
 
 ## The short version
 
-- Lexi has no accounts, no ads and no analytics or tracking tools.
+- Lexi has no accounts and no ads. Usage analytics are optional and only start if you agree to them during setup.
 - Your decks, progress, streak and settings stay on your device.
 - When you create a deck or hear a word spoken, the app sends a small request to our server, which passes it to an AI provider. Details below.
 
@@ -25,6 +25,7 @@ Your decks and cards, learning progress and review schedule, streak and daily go
 |---|---|---|---|
 | You create a deck | The topic you typed, the language pair, the level and the deck size | Our server (Cloudflare Workers), which forwards it to Anthropic (Claude API) | To generate the deck |
 | You tap a word to hear it | The word or phrase and its language | Our server, which forwards it to Google Cloud Text-to-Speech | To produce the audio |
+| You agree to share anonymous usage data (optional, asked during setup) | Anonymous events such as deck created, game played and rounds completed: language pair, level, deck size, score and the daily goal and reminder time you picked. Never the topic text or deck names. Unity also receives a device-based analytics ID | Unity Analytics | To understand how the app is used and improve it |
 | Every request above | A device identifier (a hashed value derived from your Android ID) and your local date. Your IP address is also visible to the server | Our server | To limit decks to 5 per day and to prevent abuse |
 
 Please do not type personal information into the deck topic field. Whatever you type there is sent to the providers above.
@@ -38,6 +39,10 @@ Please do not type personal information into the deck topic field. Whatever you 
   - Google Cloud: https://policies.google.com/privacy
   - Cloudflare: https://www.cloudflare.com/privacypolicy/
 - We do not sell your data and do not use it for advertising.
+
+## Optional analytics
+
+During setup Lexi asks whether you want to share anonymous usage data. The answer is off unless you say yes. If you say yes, anonymous events are sent to Unity Analytics (https://unity.com/legal/privacy-policy). You can change your mind at any time in Settings → Share anonymous usage data. Turning it off stops collection and asks Unity to delete the data collected so far. You can also email us at lexiapp.help@gmail.com.
 
 ## Notifications
 
